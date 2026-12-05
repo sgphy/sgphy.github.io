@@ -10,7 +10,7 @@ redirect_from:
 ---
 <div class="about-text" markdown="1">
 
-Hello!. Let me take you through the bits, which I think you might find interesting and relevant.
+The probability that you would ever reach this page is infinitesimal. But now that you are here with some intent (hopefully good), let me take you through the bits, which I think you might find interesting and relevant.
 
 I am presently working as a Manufacturing Design Engineer (Electron Optics) at [KLA](https://www.kla.com/). My primary job is to troubleshoot any issues related to the eBeam column, from the gun to detector. This is a big change from my previous R&D role. One of my main motivation was to stay close to hands-on experiments, instrumentation and problem-solving.
 
