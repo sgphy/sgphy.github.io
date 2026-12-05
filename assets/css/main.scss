@@ -75,13 +75,11 @@ body, p, h1, h2, h3, h4, h5, h6, .nav__list, .page__content {
   font-size: 12px !important;
 }
 
-.about-text p {
+
+.about-text p,
+.post-body p {
   text-align: justify;
   hyphens: auto;
   -webkit-hyphens: auto;
-}
-
-.about-text p:nth-of-type(even) {
-  margin-left: 3em;   /* indent for every second paragraph */
 }
 
