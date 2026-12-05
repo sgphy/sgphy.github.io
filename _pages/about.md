@@ -8,6 +8,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
+<div class="about-text" markdown="1">
 
 Hello!. Let me take you through the bits, which I think you might find interesting and relevant.
 
@@ -35,4 +36,6 @@ I recently read "Critical mass" by Phillip Ball. It was scientific treat but did
 
 I am deeply interested in socio-politics, but unfortunately don't understand well an important chunk of it, the economics. As you might guess, very often I find myself indulged in heated debates.
 
-Recent updates - Learning Morse code.
+Recent updates - Trying to learn Morse code.
+
+</div>
