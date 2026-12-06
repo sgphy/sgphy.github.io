@@ -10,13 +10,6 @@ mathjax: true
   {% include archive-single.html %}
 {% endfor %}
 
----
-layout: archive
-title: "Research"
-permalink: /research/
-author_profile: true
----
-
 ## Complex oxides: one structure, many physics
 
 Take a transition-metal ion $$B$$, put it at the centre of an oxygen octahedron, and let a larger cation $$A$$ fill the gaps between octahedra. This is the perovskite $$ABO_3$$. How well the ions fit together is set by the Goldschmidt tolerance factor $$t=\frac{r_A+r_O}{\sqrt{2}\,(r_B+r_O)}$$. When $$t<1$$ the octahedra tilt, which narrows the electronic bands, and when $$B$$ is a small ion the crystal can gain energy by moving it off-centre.
