@@ -7,7 +7,7 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "en-ES"
+locale                   : "en-US"
 site_theme               : "air" # Currently available options are "default", "air"
 title                    : "Saptam Ganguly" #/ Site Title
 title_separator          : "-"
@@ -30,7 +30,7 @@ author:
   location         : "Europe/Asia"
   employer         : "KLA Corporation"
   uri              : # URL
-  email            : "c m p h i k e s [at] gmail.com"
+  email            : "cmphikes[at]gmail.com"
 
   # Academic websites
   academia         : # URL
